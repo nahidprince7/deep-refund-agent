@@ -1,0 +1,10 @@
+[
+  {"product_id": "P-01", "name": "Wireless headphones", "category": "electronics"},
+  {"product_id": "P-02", "name": "Cotton T-shirt", "category": "fashion"},
+  {"product_id": "P-03", "name": "Smartwatch", "category": "electronics"},
+  {"product_id": "P-04", "name": "Rajshahi mango box (5 kg)", "category": "groceries"},
+  {"product_id": "P-05", "name": "Rice cooker", "category": "home_appliances"},
+  {"product_id": "P-06", "name": "Laptop", "category": "electronics"},
+  {"product_id": "P-07", "name": "School backpack", "category": "bags"},
+  {"product_id": "P-08", "name": "Bluetooth speaker", "category": "electronics"}
+]

@@ -1,0 +1,13 @@
+[project]
+name = "refund-desk"
+version = "0.1.0"
+description = "An AI agent that works a queue of e-commerce return requests, built with LangChain Deep Agents"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.7.19",
+    "ipykernel>=7.3.0",
+    "langchain>=1.4.2",
+    "langchain-openai>=1.6.2",
+    "pandas>=3.0.6",
+    "python-dotenv>=1.2.3",
+]

@@ -1,0 +1,7 @@
+[
+  {"customer_id": "C-01", "name": "Rafiq Ahmed", "returns_last_90_days": 0},
+  {"customer_id": "C-02", "name": "Sumaiya Islam", "returns_last_90_days": 1},
+  {"customer_id": "C-03", "name": "Tanvir Hossain", "returns_last_90_days": 4},
+  {"customer_id": "C-04", "name": "Nusrat Jahan", "returns_last_90_days": 0},
+  {"customer_id": "C-05", "name": "Arif Chowdhury", "returns_last_90_days": 2}
+]
