@@ -1,0 +1,18 @@
+[
+  {"request_id": "R-101", "order_id": "O-501", "request_date": "2026-11-23", "reason": "damaged", "opened": true, "photo_attached": true,
+   "message": "The left ear cup of the headphones was cracked when I opened the box. Photo attached."},
+  {"request_id": "R-102", "order_id": "O-502", "request_date": "2026-11-25", "reason": "change_of_mind", "opened": false, "photo_attached": false,
+   "message": "I found a better colour elsewhere and would like to send the T-shirt back. It's still in its packet."},
+  {"request_id": "R-103", "order_id": "O-503", "request_date": "2026-11-24", "reason": "change_of_mind", "opened": false, "photo_attached": false,
+   "message": "Changed my mind about the smartwatch, it's unopened. Please refund me."},
+  {"request_id": "R-104", "order_id": "O-504", "request_date": "2026-11-25", "reason": "change_of_mind", "opened": false, "photo_attached": false,
+   "message": "My family bought mangoes too, so we have too many. Can I return this box?"},
+  {"request_id": "R-105", "order_id": "O-505", "request_date": "2026-11-25", "reason": "change_of_mind", "opened": false, "photo_attached": false,
+   "message": "We got a rice cooker as a gift, so we don't need this one. The box is sealed."},
+  {"request_id": "R-106", "order_id": "O-506", "request_date": "2026-11-24", "reason": "defective", "opened": true, "photo_attached": true,
+   "message": "The laptop won't turn on at all, even after charging overnight. Photo of the blank screen attached."},
+  {"request_id": "R-107", "order_id": "O-507", "request_date": "2026-11-22", "reason": "wrong_item", "opened": true, "photo_attached": false,
+   "message": "I ordered a blue backpack and got a pink one."},
+  {"request_id": "R-108", "order_id": "O-508", "request_date": "2026-11-23", "reason": "change_of_mind", "opened": true, "photo_attached": false,
+   "message": "I tried the speaker for a day and the sound isn't for me. I'd like to return it."}
+]

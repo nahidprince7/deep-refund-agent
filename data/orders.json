@@ -1,0 +1,10 @@
+[
+  {"order_id": "O-501", "customer_id": "C-01", "product_id": "P-01", "price": 3500, "delivery_charge": 80, "delivered_date": "2026-11-20"},
+  {"order_id": "O-502", "customer_id": "C-02", "product_id": "P-02", "price": 1200, "delivery_charge": 60, "delivered_date": "2026-11-10"},
+  {"order_id": "O-503", "customer_id": "C-03", "product_id": "P-03", "price": 8000, "delivery_charge": 80, "delivered_date": "2026-11-22"},
+  {"order_id": "O-504", "customer_id": "C-04", "product_id": "P-04", "price": 1500, "delivery_charge": 60, "delivered_date": "2026-11-24"},
+  {"order_id": "O-505", "customer_id": "C-05", "product_id": "P-05", "price": 4200, "delivery_charge": 100, "delivered_date": "2026-11-21"},
+  {"order_id": "O-506", "customer_id": "C-04", "product_id": "P-06", "price": 85000, "delivery_charge": 0, "delivered_date": "2026-11-23"},
+  {"order_id": "O-507", "customer_id": "C-02", "product_id": "P-07", "price": 2500, "delivery_charge": 80, "delivered_date": "2026-11-20"},
+  {"order_id": "O-508", "customer_id": "C-05", "product_id": "P-08", "price": 3000, "delivery_charge": 80, "delivered_date": "2026-11-19"}
+]

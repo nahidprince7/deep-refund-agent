@@ -1,0 +1,10 @@
+[
+  {"request_id": "R-101", "decision": "approve", "refund": 3580, "tiny": true, "why": "Problem return with photo, within window: price 3500 + delivery 80"},
+  {"request_id": "R-102", "decision": "reject", "refund": 0, "tiny": true, "why": "Requested 15 days after delivery, outside the 7-day window"},
+  {"request_id": "R-103", "decision": "escalate", "refund": 0, "tiny": true, "why": "Customer has 4 returns in the last 90 days"},
+  {"request_id": "R-104", "decision": "reject", "refund": 0, "tiny": false, "why": "Groceries can't be returned for change of mind"},
+  {"request_id": "R-105", "decision": "approve", "refund": 4100, "tiny": false, "why": "Unopened change-of-mind return: price 4200 - 100 fee"},
+  {"request_id": "R-106", "decision": "escalate", "refund": 0, "tiny": false, "why": "Refund of 85000 is over Tk 20,000"},
+  {"request_id": "R-107", "decision": "escalate", "refund": 0, "tiny": false, "why": "Problem return without a photo"},
+  {"request_id": "R-108", "decision": "reject", "refund": 0, "tiny": false, "why": "Change-of-mind return of an opened item"}
+]
